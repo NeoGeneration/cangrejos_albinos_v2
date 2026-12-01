@@ -96,7 +96,7 @@ if (isset($_SESSION['form_data'])) {
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <title>Cangrejos Albinos | CACT Lanzarote</title>
     <meta name="description"
-        content="Cangrejos Albinos 2026 — Ciclo de charlas y conferencias en Jameos del Agua, Lanzarote. Ponentes de primer nivel en un entorno único. Reserva tu entrada gratuita.">
+        content="Ciclo de conversaciones en Jameos del Agua, producido por los CACT de Lanzarote y Mediaset España. La recaudación de la edición 2026 se destina al jardín terapéutico de Casa Paquita (AFA Lanzarote).">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://cangrejosalbinos.com/">
@@ -106,7 +106,7 @@ if (isset($_SESSION['form_data'])) {
     <meta property="og:site_name" content="Cangrejos Albinos">
     <meta property="og:title" content="Cangrejos Albinos 2026 | Charlas en Jameos del Agua, Lanzarote">
     <meta property="og:description"
-        content="Ciclo de charlas y conferencias en Jameos del Agua, Lanzarote. Ponentes de primer nivel en un entorno único. Reserva tu entrada gratuita.">
+        content="Ciclo de conversaciones en Jameos del Agua, producido por los CACT de Lanzarote y Mediaset España. La recaudación de la edición 2026 se destina al jardín terapéutico de Casa Paquita (AFA Lanzarote).">
     <meta property="og:url" content="https://cangrejosalbinos.com/">
     <meta property="og:image" content="https://cangrejosalbinos.com/assets/img/hero/thumb-final2.png">
 
@@ -114,7 +114,7 @@ if (isset($_SESSION['form_data'])) {
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Cangrejos Albinos 2026 | Charlas en Jameos del Agua, Lanzarote">
     <meta name="twitter:description"
-        content="Ciclo de charlas y conferencias en Jameos del Agua, Lanzarote. Ponentes de primer nivel en un entorno único.">
+        content="Ciclo de conversaciones en Jameos del Agua, producido por los CACT de Lanzarote y Mediaset España. La recaudación de la edición 2026 se destina al jardín terapéutico de Casa Paquita (AFA Lanzarote).">
     <meta name="twitter:image" content="https://cangrejosalbinos.com/assets/img/hero/thumb-final2.png">
 
     <link rel="shortcut icon" type="image/x-icon" href="assets/img/logo/favicon.png">
@@ -128,7 +128,7 @@ if (isset($_SESSION['form_data'])) {
     <link rel="stylesheet" href="assets/css/swiper-bundle.min.css?v=20260306-1">
     <link rel="stylesheet" href="assets/css/odometer.css?v=20260306-1">
     <link rel="stylesheet" href="assets/css/default.css?v=20260306-1">
-    <link rel="stylesheet" href="assets/css/main.css?v=20260306-1">
+    <link rel="stylesheet" href="assets/css/main.css?v=20261201-1">
     <link rel="stylesheet" href="assets/css/newsletter.css?v=20260306-1">
     <!-- CSS para Klaro Cookie Consent Manager -->
     <link rel="stylesheet" href="assets/css/klaro.css?v=20260306-1">
@@ -880,6 +880,8 @@ endforeach; ?>
         </div>
         <!-- edicion-2026-end -->
 
+        <!-- solidaria-wrap-start -->
+        <div class="solidaria-wrap">
         <!-- entrada-solidaria-start -->
         <div class="entrada-solidaria-section">
             <div class="container">
@@ -888,20 +890,23 @@ endforeach; ?>
                         <div class="solidaria-price-block">
                             <div class="solidaria-price-ring"></div>
                             <div class="solidaria-price-ring-outer"></div>
-                            <span class="solidaria-badge">Entrada solidaria</span>
+                            <h2 class="solidaria-badge">Entrada solidaria 2026</h2>
                             <div class="solidaria-price">10<span class="solidaria-currency">€</span></div>
                             <span class="solidaria-100">100% solidario</span>
                         </div>
                     </div>
                     <div class="col-lg-7 col-md-7 offset-lg-1">
                         <div class="solidaria-content">
-                            <h2 class="solidaria-title wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
-                                Tu entrada transforma<br>Lanzarote y La Graciosa
-                            </h2>
+                            <p class="solidaria-desc solidaria-lead wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
+                                Durante toda la edición 2026, la entrada a Cangrejos Albinos costó 10&nbsp;€.
+                                Ese dinero no se quedó en taquilla: la recaudación íntegra de las cuatro
+                                conversaciones, <strong>10.695&nbsp;€</strong>, se destina a un proyecto social
+                                de Lanzarote y La Graciosa.
+                            </p>
                             <p class="solidaria-desc wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.3s">
-                                Cada entrada es mucho más que un acceso: toda la recaudación
-                                se destina íntegramente a una entidad sin ánimo de lucro
-                                que trabaja por un futuro mejor en nuestras islas.
+                                A la convocatoria se presentaron entidades sin ánimo de lucro de la isla con
+                                propuestas en tres áreas: inclusión social, medioambiente y educación.
+                                La decisión final la tomó el público que asistió a las cuatro citas, con su voto.
                             </p>
                             <div class="solidaria-pillars wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.4s">
                                 <div class="solidaria-pillar">
@@ -917,16 +922,54 @@ endforeach; ?>
                                     <span>Educación</span>
                                 </div>
                             </div>
-                            <p class="solidaria-vote wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">
-                                <i class="fa-solid fa-check-to-slot"></i>
-                                Tú eliges el destino: al finalizar el ciclo, el público asistente vota la entidad beneficiaria.
-                            </p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
         <!-- entrada-solidaria-end -->
+
+        <!-- proyecto-ganador-start -->
+        <div id="proyecto-ganador" class="proyecto-ganador-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-7 col-md-7">
+                        <div class="ganador-content">
+                            <span class="ganador-eyebrow wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s">
+                                <i class="fa-solid fa-seedling"></i>
+                                El proyecto ganador
+                            </span>
+                            <h2 class="ganador-title wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
+                                Un jardín terapéutico para Casa Paquita
+                            </h2>
+                            <p class="ganador-entity wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.25s">
+                                <strong>AFA Lanzarote</strong> · Asociación de Familiares de Enfermos de Alzheimer
+                                y otras Demencias de Lanzarote
+                            </p>
+                            <p class="ganador-desc wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.3s">
+                                El público de Cangrejos Albinos 2026 ya ha decidido. El proyecto más votado por
+                                los asistentes a las cuatro conversaciones del ciclo es la creación del jardín
+                                terapéutico del Centro de Día Casa Paquita, de AFA Lanzarote.
+                            </p>
+                            <p class="ganador-desc wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.35s">
+                                Los 10.695&nbsp;€ recaudados con las entradas de esta edición se destinan
+                                íntegramente a hacerlo posible.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-5 offset-lg-1 wow fadeInRight" data-wow-duration="1.2s">
+                        <div class="ganador-figure">
+                            <span class="ganador-figure-label">Recaudación íntegra</span>
+                            <div class="ganador-figure-amount">10.695<span class="ganador-figure-currency">€</span></div>
+                            <span class="ganador-figure-note">Cuatro conversaciones · Edición 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- proyecto-ganador-end -->
+        </div>
+        <!-- solidaria-wrap-end -->
 
         <?php if ($showAgenda): ?>
         <!-- td-schedule-area-start -->
