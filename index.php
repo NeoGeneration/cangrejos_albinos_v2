@@ -128,7 +128,7 @@ if (isset($_SESSION['form_data'])) {
     <link rel="stylesheet" href="assets/css/swiper-bundle.min.css?v=20260306-1">
     <link rel="stylesheet" href="assets/css/odometer.css?v=20260306-1">
     <link rel="stylesheet" href="assets/css/default.css?v=20260306-1">
-    <link rel="stylesheet" href="assets/css/main.css?v=20261201-1">
+    <link rel="stylesheet" href="assets/css/main.css?v=20261201-2">
     <link rel="stylesheet" href="assets/css/newsletter.css?v=20260306-1">
     <!-- CSS para Klaro Cookie Consent Manager -->
     <link rel="stylesheet" href="assets/css/klaro.css?v=20260306-1">
@@ -899,9 +899,8 @@ endforeach; ?>
                         <div class="solidaria-content">
                             <p class="solidaria-desc solidaria-lead wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
                                 Durante toda la edición 2026, la entrada a Cangrejos Albinos costó 10&nbsp;€.
-                                Ese dinero no se quedó en taquilla: la recaudación íntegra de las cuatro
-                                conversaciones, <strong>10.695&nbsp;€</strong>, se destina a un proyecto social
-                                de Lanzarote y La Graciosa.
+                                La recaudación de las cuatro conversaciones se destina al proyecto elegido
+                                por el público.
                             </p>
                             <p class="solidaria-desc wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.3s">
                                 A la convocatoria se presentaron entidades sin ánimo de lucro de la isla con
@@ -933,7 +932,7 @@ endforeach; ?>
         <div id="proyecto-ganador" class="proyecto-ganador-section">
             <div class="container">
                 <div class="row align-items-center">
-                    <div class="col-lg-7 col-md-7">
+                    <div class="col-xl-8 col-lg-9 col-md-11 mx-auto text-center">
                         <div class="ganador-content">
                             <span class="ganador-eyebrow wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s">
                                 <i class="fa-solid fa-seedling"></i>
@@ -951,17 +950,6 @@ endforeach; ?>
                                 los asistentes a las cuatro conversaciones del ciclo es la creación del jardín
                                 terapéutico del Centro de Día Casa Paquita, de AFA Lanzarote.
                             </p>
-                            <p class="ganador-desc wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.35s">
-                                Los 10.695&nbsp;€ recaudados con las entradas de esta edición se destinan
-                                íntegramente a hacerlo posible.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="col-lg-4 col-md-5 offset-lg-1 wow fadeInRight" data-wow-duration="1.2s">
-                        <div class="ganador-figure">
-                            <span class="ganador-figure-label">Recaudación íntegra</span>
-                            <div class="ganador-figure-amount">10.695<span class="ganador-figure-currency">€</span></div>
-                            <span class="ganador-figure-note">Cuatro conversaciones · Edición 2026</span>
                         </div>
                     </div>
                 </div>

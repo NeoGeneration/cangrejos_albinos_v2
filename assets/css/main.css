@@ -9148,14 +9148,14 @@ button.td-btn-reservar:focus {
   position: relative;
 }
 
-/* Glow behind the figure (mirrors the price glow above) */
+/* Soft glow behind the centred winner block */
 .proyecto-ganador-section::before {
   content: '';
   position: absolute;
   top: 55%;
-  right: 4%;
-  transform: translateY(-50%);
-  width: 420px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 520px;
   height: 420px;
   background: radial-gradient(circle, rgba(138, 89, 148, 0.12) 0%, transparent 70%);
   pointer-events: none;
@@ -9207,7 +9207,7 @@ button.td-btn-reservar:focus {
   color: rgba(255, 255, 255, 0.55);
   font-size: 15px;
   line-height: 1.6;
-  margin-bottom: 26px;
+  margin: 0 auto 26px;
   max-width: 540px;
 }
 
@@ -9220,57 +9220,12 @@ button.td-btn-reservar:focus {
   color: rgba(255, 255, 255, 0.7);
   font-size: 16px;
   line-height: 1.85;
-  margin-bottom: 16px;
-  max-width: 560px;
+  margin: 0 auto 16px;
+  max-width: 600px;
 }
 
 .ganador-desc:last-child {
   margin-bottom: 0;
-}
-
-/* Informative figure — flat, no hover (not clickable) */
-.ganador-figure {
-  text-align: center;
-  padding: 40px 24px;
-  border: 1px solid rgba(138, 89, 148, 0.25);
-  background: rgba(138, 89, 148, 0.07);
-  border-radius: 20px;
-}
-
-.ganador-figure-label {
-  display: block;
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 11px;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.45);
-  margin-bottom: 10px;
-}
-
-.ganador-figure-amount {
-  font-size: 64px;
-  font-weight: 800;
-  line-height: 1;
-  color: #fff;
-  letter-spacing: -2px;
-  white-space: nowrap;
-}
-
-.ganador-figure-currency {
-  font-size: 28px;
-  vertical-align: super;
-  letter-spacing: 0;
-  color: #8A5994;
-  font-weight: 700;
-  margin-left: 2px;
-}
-
-.ganador-figure-note {
-  display: block;
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.5);
-  margin-top: 14px;
-  line-height: 1.5;
 }
 
 @media (max-width: 991px) {
@@ -9285,40 +9240,12 @@ button.td-btn-reservar:focus {
   .ganador-title {
     font-size: 30px;
   }
-
-  .ganador-figure {
-    padding: 32px 16px;
-  }
-
-  .ganador-figure-amount {
-    font-size: 50px;
-  }
-
-  .ganador-figure-currency {
-    font-size: 22px;
-  }
 }
 
 @media (max-width: 767px) {
   .proyecto-ganador-section::before {
-    top: auto;
-    bottom: 0;
-    right: 50%;
-    transform: translateX(50%);
     width: 300px;
     height: 300px;
-  }
-
-  .ganador-figure {
-    margin-top: 36px;
-  }
-
-  .ganador-figure-amount {
-    font-size: 60px;
-  }
-
-  .ganador-figure-currency {
-    font-size: 26px;
   }
 }
 
@@ -9341,14 +9268,6 @@ button.td-btn-reservar:focus {
 
   .ganador-desc {
     font-size: 15px;
-  }
-
-  .ganador-figure-amount {
-    font-size: 52px;
-  }
-
-  .ganador-figure-currency {
-    font-size: 22px;
   }
 }
 
